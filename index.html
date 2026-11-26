@@ -1,0 +1,395 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CONNECT NET | Internet fibra óptica em Toritama-PE</title>
+<meta name="description" content="CONNECT NET: internet 100% fibra óptica em Toritama-PE. Planos a partir de R$ 70, roteador Wi-Fi 5 GHz ou Wi-Fi 6, sem fidelidade e instalação grátis. Assine pelo WhatsApp.">
+<meta name="theme-color" content="#0b0716">
+<meta property="og:title" content="CONNECT NET | Conectando você ao mundo">
+<meta property="og:description" content="Internet fibra óptica em Toritama-PE. Planos a partir de R$ 70. Sem fidelidade e instalação grátis.">
+<meta property="og:image" content="img/og.jpg">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230b0716'/%3E%3Cg fill='none' stroke='%23b26bff' stroke-width='6' stroke-linecap='round'%3E%3Cpath d='M12 26a28 28 0 0 1 40 0'/%3E%3Cpath d='M20 35a17 17 0 0 1 24 0'/%3E%3C/g%3E%3Ccircle cx='32' cy='46' r='5' fill='%23b26bff'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,500;0,700;0,800;0,900;1,800;1,900&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#0b0716; --bg2:#120b24; --card:#170e2e; --line:rgba(178,107,255,.25);
+  --roxo:#9d4dff; --roxo2:#b26bff; --neon:#c98bff; --azul:#4f7bff;
+  --txt:#f3eefc; --mut:#b9add2; --verde:#25d366;
+  --radius:18px; color-scheme:dark;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{font-family:Montserrat,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--txt);line-height:1.6;overflow-x:hidden}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+.wrap{width:100%;max-width:1140px;margin:0 auto;padding:0 20px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;font-weight:800;border-radius:999px;padding:15px 26px;font-size:1rem;transition:transform .15s,box-shadow .2s;cursor:pointer;border:0;text-align:center}
+.btn:hover{transform:translateY(-2px)}
+.btn-zap{background:var(--verde);color:#062b14;box-shadow:0 8px 28px rgba(37,211,102,.35)}
+.btn-roxo{background:linear-gradient(135deg,var(--roxo),#6d28d9);color:#fff;box-shadow:0 8px 30px rgba(157,77,255,.45)}
+.btn-ghost{border:2px solid var(--line);color:var(--txt)}
+.btn svg{width:22px;height:22px;flex:none}
+h2{font-size:clamp(1.7rem,4vw,2.6rem);font-weight:900;line-height:1.15;letter-spacing:-.5px}
+h2 em{font-style:normal;background:linear-gradient(90deg,var(--neon),var(--roxo));-webkit-background-clip:text;background-clip:text;color:transparent}
+.kicker{display:inline-block;font-size:.8rem;font-weight:800;letter-spacing:2px;text-transform:uppercase;color:var(--neon);margin-bottom:10px}
+.sec{padding:88px 0}
+.sec-head{text-align:center;max-width:680px;margin:0 auto 48px}
+.sec-head p{color:var(--mut);margin-top:12px;font-size:1.05rem}
+
+/* topo */
+header{position:fixed;inset:0 0 auto 0;z-index:50;background:rgba(11,7,22,.82);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid rgba(178,107,255,.15)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:68px}
+.logo{display:flex;align-items:center;gap:10px;font-weight:900;font-size:1.25rem;letter-spacing:.5px}
+.logo svg{width:34px;height:34px;filter:drop-shadow(0 0 8px rgba(178,107,255,.8))}
+.logo b{color:#e6e6ee}.logo span{color:var(--roxo2)}
+.menu{display:flex;gap:26px;font-weight:700;font-size:.92rem;color:var(--mut)}
+.menu a:hover{color:#fff}
+.nav .btn{padding:10px 18px;font-size:.9rem}
+@media(max-width:900px){.menu{display:none}}
+@media(max-width:420px){.nav .btn span{display:none}.nav .btn{padding:10px}}
+
+/* hero */
+.hero{position:relative;padding:130px 0 80px;overflow:hidden;
+  background:radial-gradient(1000px 500px at 85% 10%,rgba(157,77,255,.28),transparent 60%),radial-gradient(700px 400px at 0% 90%,rgba(79,123,255,.18),transparent 60%),var(--bg)}
+.hero-grid{display:grid;grid-template-columns:1.05fr 1fr;gap:48px;align-items:center}
+.hero h1{font-size:clamp(2.3rem,6vw,4rem);font-weight:900;line-height:1.05;letter-spacing:-1px}
+.hero h1 .n{display:block;background:linear-gradient(90deg,#fff,var(--neon) 60%,var(--roxo));-webkit-background-clip:text;background-clip:text;color:transparent;font-style:italic}
+.hero p.lead{color:var(--mut);font-size:1.15rem;margin:20px 0 30px;max-width:520px}
+.hero .ctas{display:flex;flex-wrap:wrap;gap:14px}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:30px}
+.chip{display:flex;align-items:center;gap:8px;background:rgba(178,107,255,.1);border:1px solid var(--line);padding:8px 14px;border-radius:999px;font-size:.85rem;font-weight:700}
+.chip i{width:8px;height:8px;border-radius:50%;background:var(--verde);box-shadow:0 0 10px var(--verde)}
+.hero-img{position:relative;border-radius:24px;overflow:hidden;border:1px solid var(--line);box-shadow:0 30px 80px rgba(157,77,255,.35)}
+.hero-img img{width:100%;height:auto;aspect-ratio:3/2;object-fit:cover}
+.badge-preco{position:absolute;left:16px;bottom:16px;background:rgba(11,7,22,.85);border:1px solid var(--line);border-radius:16px;padding:10px 16px;backdrop-filter:blur(6px)}
+.badge-preco small{display:block;color:var(--mut);font-size:.75rem;font-weight:700}
+.badge-preco strong{font-size:1.5rem;font-weight:900}
+@media(max-width:900px){.hero-grid{grid-template-columns:1fr}.hero{padding-top:110px}}
+
+/* faixa */
+.faixa{background:linear-gradient(90deg,#6d28d9,var(--roxo),#6d28d9);padding:16px 0;overflow:hidden;white-space:nowrap}
+.faixa div{display:inline-block;animation:corre 30s linear infinite;font-weight:900;font-style:italic;letter-spacing:1px}
+.faixa span{margin:0 26px}
+@keyframes corre{to{transform:translateX(-50%)}}
+
+/* planos */
+.planos{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;align-items:stretch}
+.plano{position:relative;background:linear-gradient(180deg,var(--card),#0f0920);border:1px solid var(--line);border-radius:24px;padding:34px 28px;display:flex;flex-direction:column;transition:transform .2s,border-color .2s}
+.plano:hover{transform:translateY(-6px);border-color:var(--roxo2)}
+.plano.top{border:2px solid var(--roxo2);box-shadow:0 0 0 6px rgba(157,77,255,.12),0 25px 60px rgba(157,77,255,.3)}
+.plano .tag{position:absolute;top:-14px;left:50%;transform:translateX(-50%);background:linear-gradient(135deg,var(--roxo),#6d28d9);font-size:.75rem;font-weight:900;padding:6px 16px;border-radius:999px;letter-spacing:1px;white-space:nowrap}
+.plano h3{font-size:1rem;font-weight:800;color:var(--neon);text-transform:uppercase;letter-spacing:1px}
+.vel{font-size:3.6rem;font-weight:900;line-height:1;margin:14px 0 4px;letter-spacing:-2px}
+.vel small{font-size:1.2rem;letter-spacing:0;margin-left:4px;color:var(--mut)}
+.tv{display:inline-flex;align-items:center;gap:6px;font-size:.85rem;font-weight:800;color:#fff;background:rgba(178,107,255,.18);padding:4px 12px;border-radius:999px;margin-top:6px;width:max-content}
+.tv svg{width:16px;height:16px}
+.preco{margin:22px 0;display:flex;align-items:flex-start;gap:4px}
+.preco .rs{font-weight:800;margin-top:8px}
+.preco .v{font-size:3rem;font-weight:900;line-height:1}
+.preco .c{font-weight:800;margin-top:6px}
+.preco .m{align-self:flex-end;color:var(--mut);font-weight:700;margin-left:4px}
+.plano ul{list-style:none;display:grid;gap:10px;margin-bottom:28px;flex:1}
+.plano li{display:flex;gap:10px;color:var(--mut);font-size:.95rem}
+.plano li svg{width:20px;height:20px;flex:none;color:var(--roxo2);margin-top:2px}
+.plano .btn{width:100%}
+.obs{text-align:center;color:var(--mut);font-size:.85rem;margin-top:28px}
+@media(max-width:900px){.planos{grid-template-columns:1fr;max-width:460px;margin:0 auto;gap:34px}.plano.top{order:-1}}
+
+/* beneficios */
+.bg2{background:var(--bg2)}
+.benef{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.b{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:28px}
+.b .ic{width:54px;height:54px;border-radius:14px;display:grid;place-items:center;background:linear-gradient(135deg,rgba(157,77,255,.35),rgba(79,123,255,.25));margin-bottom:16px}
+.b .ic svg{width:28px;height:28px;color:#fff}
+.b h3{font-size:1.1rem;font-weight:800;margin-bottom:6px}
+.b p{color:var(--mut);font-size:.95rem}
+@media(max-width:900px){.benef{grid-template-columns:1fr 1fr}}
+@media(max-width:560px){.benef{grid-template-columns:1fr}}
+
+/* cobertura */
+.cob{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}
+.cob p{color:var(--mut);margin:16px 0 24px;font-size:1.05rem}
+.mapa{position:relative;aspect-ratio:1/1;max-width:440px;margin:0 auto;width:100%}
+.mapa .r{position:absolute;inset:0;margin:auto;border-radius:50%;border:2px solid rgba(178,107,255,.45);animation:pulso 3s ease-out infinite}
+.mapa .r:nth-child(2){animation-delay:1s}.mapa .r:nth-child(3){animation-delay:2s}
+@keyframes pulso{from{transform:scale(.2);opacity:1}to{transform:scale(1);opacity:0}}
+.mapa .centro{position:absolute;inset:0;margin:auto;width:150px;height:150px;border-radius:50%;background:radial-gradient(circle,var(--roxo),#4c1d95);display:grid;place-items:center;text-align:center;box-shadow:0 0 60px rgba(157,77,255,.7);font-weight:900;line-height:1.2}
+.mapa .centro small{display:block;font-weight:700;font-size:.8rem;opacity:.85}
+@media(max-width:900px){.cob{grid-template-columns:1fr}}
+
+/* indique */
+.indique{position:relative;border-radius:28px;padding:56px;overflow:hidden;background:radial-gradient(600px 300px at 100% 0%,rgba(255,200,60,.18),transparent 60%),linear-gradient(135deg,#2a1150,#160a2e);border:1px solid var(--line)}
+.ind-grid{display:grid;grid-template-columns:1.1fr 1fr;gap:40px;align-items:center}
+.passos{display:grid;gap:14px;margin:26px 0}
+.passo{display:flex;align-items:center;gap:16px;background:rgba(255,255,255,.05);border:1px solid var(--line);border-radius:16px;padding:14px 18px;font-weight:700}
+.passo b{width:36px;height:36px;border-radius:50%;flex:none;display:grid;place-items:center;background:linear-gradient(135deg,var(--roxo),#6d28d9);font-weight:900}
+.ganhos{display:grid;gap:12px}
+.ganho{display:flex;justify-content:space-between;align-items:center;background:rgba(11,7,22,.55);border:1px solid var(--line);border-radius:16px;padding:16px 20px}
+.ganho span{color:var(--mut);font-weight:700;font-size:.92rem}
+.ganho strong{font-size:1.5rem;font-weight:900;color:var(--neon)}
+.bonus{display:flex;gap:14px;align-items:center;background:linear-gradient(135deg,#f5b301,#ffdd66);color:#2a1800;border-radius:16px;padding:16px 20px;font-weight:800}
+.bonus svg{width:34px;height:34px;flex:none}
+.ind-nota{color:var(--mut);font-size:.9rem;margin-top:14px}
+@media(max-width:900px){.ind-grid{grid-template-columns:1fr}.indique{padding:32px 20px}}
+
+/* faq */
+.faq{max-width:780px;margin:0 auto;display:grid;gap:12px}
+details{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:0 22px}
+summary{cursor:pointer;list-style:none;padding:20px 0;font-weight:800;display:flex;justify-content:space-between;gap:16px;align-items:center}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font-size:1.6rem;color:var(--roxo2);line-height:1;transition:transform .2s}
+details[open] summary::after{transform:rotate(45deg)}
+details p{color:var(--mut);padding-bottom:20px}
+
+/* suporte */
+.sup{display:grid;grid-template-columns:repeat(2,1fr);gap:20px;max-width:780px;margin:40px auto 0}
+.sup a{display:flex;align-items:center;gap:16px;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:20px;transition:border-color .2s}
+.sup a:hover{border-color:var(--verde)}
+.sup .z{width:48px;height:48px;border-radius:50%;background:var(--verde);display:grid;place-items:center;flex:none}
+.sup .z svg{width:26px;height:26px;color:#fff}
+.sup small{display:block;color:var(--mut);font-weight:700}
+.sup strong{font-size:1.15rem;font-weight:900}
+@media(max-width:600px){.sup{grid-template-columns:1fr}}
+
+/* cta final */
+.final{text-align:center;padding:90px 0;background:radial-gradient(700px 300px at 50% 100%,rgba(157,77,255,.35),transparent 70%)}
+.final p{color:var(--mut);margin:14px auto 30px;max-width:520px;font-size:1.05rem}
+
+footer{border-top:1px solid rgba(178,107,255,.15);padding:30px 0 100px;color:var(--mut);font-size:.88rem}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px;align-items:center}
+
+/* botao flutuante */
+.flutua{position:fixed;right:18px;bottom:18px;z-index:60;width:62px;height:62px;border-radius:50%;background:var(--verde);display:grid;place-items:center;box-shadow:0 10px 30px rgba(37,211,102,.5);animation:pula 2.5s ease-in-out infinite}
+.flutua svg{width:34px;height:34px;color:#fff}
+.flutua::before{content:"";position:absolute;inset:0;border-radius:50%;border:3px solid var(--verde);animation:pulso2 2s ease-out infinite}
+@keyframes pulso2{from{transform:scale(1);opacity:.8}to{transform:scale(1.6);opacity:0}}
+@keyframes pula{0%,100%{transform:translateY(0)}50%{transform:translateY(-4px)}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="zap" viewBox="0 0 24 24"><path fill="currentColor" d="M17.47 14.38c-.3-.15-1.75-.86-2.02-.96-.27-.1-.47-.15-.67.15-.2.3-.77.96-.94 1.16-.17.2-.35.22-.65.07-.3-.15-1.25-.46-2.38-1.47-.88-.79-1.47-1.76-1.65-2.06-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.21 3.08c.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.63.71.23 1.36.2 1.87.12.57-.09 1.75-.72 2-1.41.25-.7.25-1.29.17-1.41-.07-.13-.27-.2-.57-.35zM12.04 21.5h-.01a9.45 9.45 0 0 1-4.82-1.32l-.35-.21-3.58.94.96-3.49-.23-.36a9.43 9.43 0 0 1-1.45-5.03c0-5.22 4.25-9.47 9.48-9.47a9.4 9.4 0 0 1 6.7 2.78 9.4 9.4 0 0 1 2.77 6.7c0 5.22-4.25 9.46-9.47 9.46zm8.06-17.53A11.33 11.33 0 0 0 12.04.63C5.76.63.65 5.74.65 12.02c0 2 .52 3.96 1.52 5.69L.55 23.6l6.04-1.58a11.37 11.37 0 0 0 5.44 1.39h.01c6.28 0 11.39-5.11 11.39-11.39 0-3.04-1.18-5.9-3.33-8.05z"/></symbol>
+  <symbol id="ok" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" d="M5 12.5l4.5 4.5L19 7.5"/></symbol>
+  <symbol id="tv" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><rect x="2.5" y="6" width="19" height="13" rx="2"/><path d="M8 2.5l4 3.5 4-3.5"/><path d="M10 10v5l4-2.5z" fill="currentColor"/></g></symbol>
+  <symbol id="wifi" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M2.5 9a14 14 0 0 1 19 0"/><path d="M6 12.8a9 9 0 0 1 12 0"/><path d="M9.3 16.3a4.2 4.2 0 0 1 5.4 0"/></g><circle cx="12" cy="19.6" r="1.6" fill="currentColor"/></symbol>
+</svg>
+
+<header>
+  <div class="wrap nav">
+    <a href="#inicio" class="logo" aria-label="CONNECT NET, início">
+      <svg viewBox="0 0 24 24" style="color:#b26bff"><use href="#wifi"/></svg>
+      <div><b>CONNECT</b> <span>NET</span></div>
+    </a>
+    <nav class="menu" aria-label="Menu">
+      <a href="#planos">Planos</a>
+      <a href="#vantagens">Vantagens</a>
+      <a href="#cobertura">Cobertura</a>
+      <a href="#indique">Indique e ganhe</a>
+      <a href="#duvidas">Dúvidas</a>
+    </nav>
+    <a class="btn btn-zap js-zap" data-msg="Olá! Vim pelo site da CONNECT NET e quero saber mais sobre os planos." href="#" aria-label="Falar no WhatsApp"><svg><use href="#zap"/></svg><span>Fale conosco</span></a>
+  </div>
+</header>
+
+<main>
+<section class="hero" id="inicio">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="kicker">Internet fibra óptica em Toritama-PE</span>
+      <h1>Internet de verdade! <span class="n">Navegue sem limites.</span></h1>
+      <p class="lead">Mais velocidade, estabilidade e conexão para você e sua família. Planos a partir de <strong style="color:#fff">R$ 70 por mês</strong>, com roteador Wi-Fi 5 GHz ou Wi-Fi 6 e instalação grátis.</p>
+      <div class="ctas">
+        <a class="btn btn-zap js-zap" data-msg="Olá! Vim pelo site da CONNECT NET e quero assinar um plano de internet." href="#"><svg><use href="#zap"/></svg>Solicite já seu plano</a>
+        <a class="btn btn-ghost" href="#planos">Ver os planos</a>
+      </div>
+      <div class="chips">
+        <div class="chip"><i></i>Sem fidelidade</div>
+        <div class="chip"><i></i>Instalação grátis</div>
+        <div class="chip"><i></i>100% fibra óptica</div>
+      </div>
+    </div>
+    <div class="hero-img">
+      <img src="img/banner.jpg" alt="CONNECT NET, conectando você ao mundo" width="1248" height="832" fetchpriority="high">
+      <div class="badge-preco"><small>Planos a partir de</small><strong>R$ 70<span style="font-size:1rem">,00/mês</span></strong></div>
+    </div>
+  </div>
+</section>
+
+<div class="faixa" aria-hidden="true"><div>
+  <span>CONECTANDO VOCÊ AO MUNDO</span><span>✦</span><span>INTERNET DE VERDADE</span><span>✦</span><span>NAVEGUE SEM LIMITES</span><span>✦</span><span>SEM FIDELIDADE</span><span>✦</span><span>INSTALAÇÃO GRÁTIS</span><span>✦</span>
+  <span>CONECTANDO VOCÊ AO MUNDO</span><span>✦</span><span>INTERNET DE VERDADE</span><span>✦</span><span>NAVEGUE SEM LIMITES</span><span>✦</span><span>SEM FIDELIDADE</span><span>✦</span><span>INSTALAÇÃO GRÁTIS</span><span>✦</span>
+</div></div>
+
+<section class="sec" id="planos">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="kicker">Planos por assinatura</span>
+      <h2>Escolha o plano <em>ideal para sua casa</em></h2>
+      <p>Você escolhe o plano e paga só a mensalidade. A instalação é grátis e o roteador Wi-Fi já vem junto.</p>
+    </div>
+    <div class="planos">
+      <article class="plano">
+        <h3>Plano Básico</h3>
+        <div class="vel">350<small>MEGA</small></div>
+        <div class="preco"><span class="rs">R$</span><span class="v">70</span><span class="c">,00</span><span class="m">/mês</span></div>
+        <ul>
+          <li><svg><use href="#ok"/></svg>Fibra óptica 100% dedicada</li>
+          <li><svg><use href="#ok"/></svg>Roteador Wi-Fi 5 GHz ou Wi-Fi 6</li>
+          <li><svg><use href="#ok"/></svg>Ideal para redes sociais, vídeos e estudos</li>
+          <li><svg><use href="#ok"/></svg>Sem fidelidade</li>
+        </ul>
+        <a class="btn btn-roxo js-zap" data-msg="Olá! Quero assinar o Plano Básico de 350 MEGA por R$ 70,00. Vim pelo site." href="#"><svg><use href="#zap"/></svg>Assinar pelo WhatsApp</a>
+      </article>
+      <article class="plano top">
+        <span class="tag">MAIS POPULAR</span>
+        <h3>Essenciais Família</h3>
+        <div class="vel">450<small>MEGA</small></div>
+        <span class="tv"><svg><use href="#tv"/></svg>+ Canais de TV</span>
+        <div class="preco"><span class="rs">R$</span><span class="v">85</span><span class="c">,00</span><span class="m">/mês</span></div>
+        <ul>
+          <li><svg><use href="#ok"/></svg>Fibra óptica 100% dedicada</li>
+          <li><svg><use href="#ok"/></svg>Roteador Wi-Fi 5 GHz ou Wi-Fi 6</li>
+          <li><svg><use href="#ok"/></svg>TV com muitos canais</li>
+          <li><svg><use href="#ok"/></svg>Perfeito para a família toda conectada</li>
+        </ul>
+        <a class="btn btn-zap js-zap" data-msg="Olá! Quero assinar o Plano Essenciais Família de 450 MEGA + canais de TV por R$ 85,00. Vim pelo site." href="#"><svg><use href="#zap"/></svg>Assinar pelo WhatsApp</a>
+      </article>
+      <article class="plano">
+        <h3>Super Premium</h3>
+        <div class="vel">700<small>MEGA</small></div>
+        <span class="tv"><svg><use href="#tv"/></svg>+ Canais de TV</span>
+        <div class="preco"><span class="rs">R$</span><span class="v">135</span><span class="c">,00</span><span class="m">/mês</span></div>
+        <ul>
+          <li><svg><use href="#ok"/></svg>Fibra óptica 100% dedicada</li>
+          <li><svg><use href="#ok"/></svg>Roteador Wi-Fi 5 GHz ou Wi-Fi 6</li>
+          <li><svg><use href="#ok"/></svg>TV com muitos canais</li>
+          <li><svg><use href="#ok"/></svg>Para jogos online, home office e muitos aparelhos</li>
+        </ul>
+        <a class="btn btn-roxo js-zap" data-msg="Olá! Quero assinar o Plano Super Premium de 700 MEGA + canais de TV por R$ 135,00. Vim pelo site." href="#"><svg><use href="#zap"/></svg>Assinar pelo WhatsApp</a>
+      </article>
+    </div>
+    <p class="obs">Ao clicar, o WhatsApp abre com a mensagem pronta. É só enviar que a nossa equipe responde.</p>
+  </div>
+</section>
+
+<section class="sec bg2" id="vantagens">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="kicker">Por que a CONNECT NET</span>
+      <h2>Mais conexão para você <em>ir mais longe</em></h2>
+    </div>
+    <div class="benef">
+      <div class="b"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 20c4-1 6-3 8-8M4 14c5 0 9-4 10-10M10 20c4-2 8-6 10-12"/></svg></div><h3>Fibra óptica 100% dedicada</h3><p>Tecnologia de ponta que leva internet rápida e estável até a sua casa.</p></div>
+      <div class="b"><div class="ic"><svg viewBox="0 0 24 24"><use href="#wifi"/></svg></div><h3>Roteador Wi-Fi 5 GHz ou Wi-Fi 6</h3><p>Trabalhamos com roteadores Wi-Fi 5 GHz e Wi-Fi 6, a tecnologia mais nova, com sinal forte para celular, TV e computador.</p></div>
+      <div class="b"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M8.5 12l2.5 2.5 4.5-5"/></svg></div><h3>Conexão estável</h3><p>Navegue, assista e jogue sem quedas e sem travamentos.</p></div>
+      <div class="b"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 11V7a5 5 0 0 1 9.9-1"/><rect x="4" y="11" width="16" height="10" rx="2"/></svg></div><h3>Sem fidelidade</h3><p>Você fica porque gosta, não porque é obrigado. Sem multa de cancelamento.</p></div>
+      <div class="b"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11l9-7 9 7"/><path d="M5 10v10h14V10"/><path d="M10 20v-6h4v6"/></svg></div><h3>Instalação grátis</h3><p>Você paga só a mensalidade do plano que escolher. A instalação fica por nossa conta, sem custo extra.</p></div>
+      <div class="b"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 14v-2a8 8 0 0 1 16 0v2"/><rect x="3" y="14" width="4" height="6" rx="1.5"/><rect x="17" y="14" width="4" height="6" rx="1.5"/></svg></div><h3>Suporte especializado</h3><p>Atendimento rápido e de perto, direto pelo WhatsApp, com gente daqui.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="cobertura">
+  <div class="wrap cob">
+    <div>
+      <span class="kicker">Área de cobertura</span>
+      <h2>Atendemos <em>Toritama-PE</em></h2>
+      <p>A CONNECT NET leva internet fibra óptica para casas e comércios de Toritama. Mande seu endereço pelo WhatsApp e a gente confirma na hora se já chegamos na sua rua.</p>
+      <a class="btn btn-zap js-zap" data-msg="Olá! Quero saber se a CONNECT NET atende no meu endereço em Toritama. Minha rua é: " href="#"><svg><use href="#zap"/></svg>Consultar meu endereço</a>
+    </div>
+    <div class="mapa" aria-hidden="true">
+      <div class="r"></div><div class="r"></div><div class="r"></div>
+      <div class="centro"><div>TORITAMA<small>Pernambuco</small></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="indique" style="padding-top:20px">
+  <div class="wrap">
+    <div class="indique">
+      <div class="ind-grid">
+        <div>
+          <span class="kicker">Trabalhe com a gente</span>
+          <h2>Ganhe dinheiro <em>indicando a CONNECT NET</em></h2>
+          <p style="color:var(--mut);margin-top:12px;font-size:1.05rem">A primeira mensalidade é <strong style="color:#fff">toda sua</strong>. Venda pelo WhatsApp ou de porta em porta.</p>
+          <div class="passos">
+            <div class="passo"><b>1</b>Você indica o cliente</div>
+            <div class="passo"><b>2</b>A empresa faz a instalação</div>
+            <div class="passo"><b>3</b>Você recebe 100% da primeira mensalidade via PIX</div>
+          </div>
+          <a class="btn btn-zap js-zap" data-msg="Olá! Quero trabalhar com a CONNECT NET indicando clientes. Como faço para começar?" href="#"><svg><use href="#zap"/></svg>Quero começar a indicar</a>
+        </div>
+        <div>
+          <div class="ganhos">
+            <div class="ganho"><span>Indicou o Básico 350 MEGA</span><strong>R$ 70</strong></div>
+            <div class="ganho"><span>Indicou o Essenciais Família</span><strong>R$ 85</strong></div>
+            <div class="ganho"><span>Indicou o Super Premium</span><strong>R$ 135</strong></div>
+            <div class="bonus"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.9 6.3 6.9.7-5.2 4.6 1.5 6.8L12 17l-6.1 3.4 1.5-6.8L2.2 9l6.9-.7z"/></svg><div>Bônus especial: fez 10 vendas? Ganha R$ 100 extra!</div></div>
+          </div>
+          <p class="ind-nota">Sem meta obrigatória e sem custo para começar.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec bg2" id="duvidas">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="kicker">Dúvidas e suporte</span>
+      <h2>Perguntas <em>frequentes</em></h2>
+    </div>
+    <div class="faq">
+      <details><summary>Tem taxa de instalação?</summary><p>Não. A instalação é grátis em todos os planos. Você paga apenas a mensalidade do plano que escolher.</p></details>
+      <details><summary>Tem fidelidade ou multa para cancelar?</summary><p>Não. Nossos planos são sem fidelidade. Você pode cancelar quando quiser.</p></details>
+      <details><summary>O roteador Wi-Fi vem junto com o plano?</summary><p>Sim. O roteador vem junto com o plano. Trabalhamos com roteadores Wi-Fi 5 GHz e Wi-Fi 6. Pergunte no WhatsApp qual é o melhor para a sua casa.</p></details>
+      <details><summary>Como faço para assinar?</summary><p>É só clicar em "Assinar pelo WhatsApp" no plano que você quer. A conversa abre com a mensagem pronta, você envia seu nome e endereço e a gente agenda a instalação.</p></details>
+      <details><summary>A CONNECT NET atende na minha rua?</summary><p>Atendemos Toritama-PE. Mande seu endereço pelo WhatsApp que confirmamos na hora.</p></details>
+      <details><summary>Minha internet está com problema. O que eu faço?</summary><p>Primeiro, desligue o roteador da tomada, espere 30 segundos e ligue de novo. Se continuar, chame o nosso suporte pelo WhatsApp que a equipe resolve para você.</p></details>
+    </div>
+    <div class="sup">
+      <a class="js-zap" data-msg="Olá! Sou cliente da CONNECT NET e preciso de suporte técnico." href="#"><span class="z"><svg><use href="#zap"/></svg></span><span><small>Suporte e vendas (WhatsApp)</small><strong>(81) 99499-5214</strong></span></a>
+      <a class="js-zap" data-num="5581991850377" data-msg="Olá! Vim pelo site da CONNECT NET." href="#"><span class="z"><svg><use href="#zap"/></svg></span><span><small>Atendimento (WhatsApp)</small><strong>(81) 99185-0377</strong></span></a>
+    </div>
+  </div>
+</section>
+
+<section class="final">
+  <div class="wrap">
+    <h2>Pronto para ter <em>internet de verdade?</em></h2>
+    <p>Chame agora mesmo no WhatsApp e faça já seu plano. A instalação é grátis.</p>
+    <a class="btn btn-zap js-zap" data-msg="Olá! Vim pelo site da CONNECT NET e quero assinar um plano de internet." href="#"><svg><use href="#zap"/></svg>Chamar no WhatsApp</a>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="logo" style="font-size:1rem"><svg viewBox="0 0 24 24" style="color:#b26bff;width:26px;height:26px"><use href="#wifi"/></svg><div><b>CONNECT</b> <span>NET</span></div></div>
+    <div>Conectando você ao mundo · Toritama-PE</div>
+    <div>© <span id="ano">2026</span> CONNECT NET</div>
+  </div>
+</footer>
+
+<a class="flutua js-zap" data-msg="Olá! Vim pelo site da CONNECT NET." href="#" aria-label="Falar no WhatsApp"><svg><use href="#zap"/></svg></a>
+
+<script>
+  // Número principal do WhatsApp (com 55 do Brasil e 81 do DDD)
+  var WHATSAPP = "5581994995214";
+  document.querySelectorAll(".js-zap").forEach(function (a) {
+    var num = a.getAttribute("data-num") || WHATSAPP;
+    a.href = "https://wa.me/" + num + "?text=" + encodeURIComponent(a.getAttribute("data-msg") || "");
+    a.target = "_blank";
+    a.rel = "noopener";
+  });
+  document.getElementById("ano").textContent = new Date().getFullYear();
+</script>
+</body>
+</html>
